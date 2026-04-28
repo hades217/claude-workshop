@@ -4,6 +4,11 @@ node_modules/
 npm-debug.log*
 yarn-error.log*
 
+# 不上传 lock —— 避免跨平台 rollup native 二进制 bug (npm#4828)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
 # Slidev build output
 **/dist/
 **/.slidev/
